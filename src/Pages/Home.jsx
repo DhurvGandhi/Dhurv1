@@ -1,5 +1,5 @@
 import React from 'react';
-import './Home.css'; // optional if you want separate styles
+
 
 const Home = () => {
   return (
