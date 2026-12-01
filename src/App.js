@@ -1,9 +1,11 @@
-import logo from './logo.svg';
 import './App.css';
+import Footer from './Components/Footer.jsx';
+import Header from './Components/Header.jsx';
 
 function App() {
   return (
     <div className="App">
+
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
@@ -18,6 +20,9 @@ function App() {
           Hello
         </a>
       </header>
+        <Footer/>
+      <Header/>
+
     </div>
   );
 }
